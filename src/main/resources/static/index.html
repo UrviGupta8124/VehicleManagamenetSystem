@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Vehicle Management System</h1>
+
+<!-- ADD FORM -->
+<div class="form-container">
+    <h2>Add Vehicle</h2>
+    <input type="text" id="field1" placeholder="Vehicle Number">
+    <input type="text" id="field2" placeholder="Owner Name">
+    <input type="text" id="field3" placeholder="Vehicle Type">
+    <button class="primary-btn" onclick="add()">Add</button>
+</div>
+
+<hr>
+
+<h2 style="text-align:center;">Vehicle List</h2>
+
+<!-- TABLE -->
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Vehicle Number</th>
+            <th>Owner Name</th>
+            <th>Vehicle Type</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody id="itemTable"></tbody>
+</table>
+
+<!-- EDIT MODAL -->
+<div id="editModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">✖</span>
+
+        <h2>Update Vehicle</h2>
+
+        <input type="hidden" id="editItemId">
+
+        <input type="text" id="editField1" placeholder="Vehicle Number">
+        <input type="text" id="editField2" placeholder="Owner Name">
+        <input type="text" id="editField3" placeholder="Vehicle Type">
+
+        <button class="primary-btn" onclick="update()">Update</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
